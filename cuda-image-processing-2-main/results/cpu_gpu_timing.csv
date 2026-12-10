@@ -1,0 +1,4 @@
+operation,cpu_ms,gpu_ms
+grayscale,1.48226,7.53024
+gaussian,9.38676,3.9688
+sobel,8.069,3.67526
